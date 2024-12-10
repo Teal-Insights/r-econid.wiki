@@ -24,26 +24,35 @@ An MVP of the `econid` package would need to: 1. accomplish at least one of the 
 - [ ] Submit to CRAN.
 
 Goal 1
+
 - [x] Scrape and export the World Bank geographies and counterparts.
 - [ ] Automate the process, detecting changes and updating/alerting as needed.
 - [ ] Export these as static data objects.
 - [ ] Write tests and documentation.
+
 Goal 2
+
 - [ ] Develop regex to allow for matching on country names.
 - [ ] Automate the process to generate this mapping, detecting changes and updating/alerting as needed.
 - [ ] Export this mapping as a static data object (and/or a helper function).
 - [ ] Write tests, including to check that we don't have any GPL-3.0 dependencies, and documentation.
+
 Goal 3
+
 - [ ] Scrape Paris Club membership.
 - [ ] Automate the process, detecting changes and updating/alerting as needed.
 - [ ] Export this mapping as a static data object (and/or a helper function).
 - [ ] Write tests and documentation.
+
 Goal 4
+
 - [ ] Scrape and export IMF country codes.
 - [ ] Map IMF country codes to World Bank country/counterpart codes.
 - [ ] Export these mappings as static data objects (and/or helper functions).
 - [ ] Write tests and documentation.
+
 Goal 5
+
 - [ ] Develop a standardized set of geography codes that encompasses all of the geographies in the World Bank, IMF, and other datasets.
 - [ ] Export these codes as a static data object (and/or helper function).
 - [ ] Write tests and documentation.
